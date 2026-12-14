@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guilhemreguimaraes27052005-blip.github.io/achadinhos-do-dia/sitemap.xml
